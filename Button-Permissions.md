@@ -1,4 +1,3 @@
-# Button Permissions
 For each button inside the menu a button permission can be set. The permission is coded to the end of a NC name and is surrounded by `{}`. It contains KEYWORDS and OPERATORS.
 
 ## OPERATORS (listed in order of their precedence)
