@@ -22,8 +22,17 @@ Operators may be surrounded by spaces
 
 ## Examples:
 
-`SET:Button{1~3}` : The Button is shown if the user is seated on seat number 1 or 3<br />
-`SET:Button{owner~2}` : The Button is shown to the object owner and also to anyone sitting on seat number 2<br />
-`SET:Button{owner & !victim}` : The button is shown to the object owner, but only if he/she isn't a victim (victim is a [[User Defined Permission]] used by the new RLV+ plugin)<br />
-`SET:Button{1 ~ 3 & group}` : The button is shown to the user on seat 1.The button is also shown to the user on seat 3 if he/she has the same active group as the Object.<br />
-`SET:Button{seated ~ owner}` : The button is shown to anybody who sits and also to the object owner.
+`SET:Button{1~3}`  
+The Button is shown if the user is seated on seat number 1 or 3
+
+`SET:Button{owner~2}`  
+The Button is shown to the object owner and also to anyone sitting on seat number 2
+
+`SET:Button{owner & !victim}`  
+The button is shown to the object owner, but only if he/she isn't a victim (victim is a [[User Defined Permission]] used by the new RLV+ plugin)
+
+`SET:Button{1 ~ 3 & group}`  
+The button is shown to the user on seat 1.The button is also shown to the user on seat 3 if he/she has the same active group as the Object.
+
+`SET:Button{seated ~ owner}`  
+The button is shown to anybody who sits and also to the object owner.
