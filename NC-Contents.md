@@ -1,12 +1,12 @@
 There are several key words that nPose is looking for when processing lines within a notecard.  These key words are as follows:
-* ANIM
-* SCHMO
-* SCHMOE
-* [PROP](### PROP)
-* LINKMSG
-* PAUSE
-* SATMSG
-* NOTSATMSG
+* [ANIM](#anim)
+* [SCHMO](#schmo and schmoe)
+* [SCHMOE](#schmo and schmoe)
+* [PROP](#prop)
+* [LINKMSG](#linkmsg)
+* [PAUSE](#pause)
+* [SATMSG](#satmsg)
+* [NOTSATMSG](#notsatmsg)
 
 Key words are always all capital letters.
 
