@@ -2,7 +2,7 @@ There are several key words that nPose is looking for when processing lines with
 * [ANIM](### ANIM)
 * SCHMO
 * SCHMOE
-* PROP
+* [PROP](### PROP)
 * LINKMSG
 * PAUSE
 * SATMSG
@@ -35,7 +35,7 @@ If the core sees only one line in the notecard, it will setup nPose to have only
 
 _NOTE:  The facials and seat names are optional.  They do not have to be included for the rest to work._
 
-### **SCHMO AND SCHMOE**
+### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
 
 _NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILD USING THE KEYWORD 'ANIM'._
@@ -54,7 +54,7 @@ Since this function only replaces seats and does not add them there should be a 
 *  When multiple SCHMO lines are in the same notecard, only the menu users' seats will change.
 *  When multiple SCHMOE lines are in the same notecard, all these seats will change.
 
-### **PROP**
+### PROP
 The syntax is as follows:
 * PROP|propName|<0,0,0>|<0,0,0>[|explicit]
 
@@ -66,7 +66,7 @@ As always the position and rotation vectors are an offset referenced from the pr
 The syntax for explicit die command:
 * PROP|propName|propName=die
 
-### **LINKMSG**
+### LINKMSG
 The syntax is as follows:
 * LINKMSG|arbNum|message[|%AVKEY%[|pauseTime]]
 
@@ -77,13 +77,13 @@ LINKMSG lines execute as soon as they are processed from the notecard and the li
 The optional %AVKEY% is used when a specific command needs to know who touched the menu.  This will grab the menu toucher's key and pass it along with the message. 
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose send the message (such as temp attach commands).  No other functions will be delayed if this LINKMSG is the last line in the notecard.
 
-### **PAUSE**
+### PAUSE
 The syntax is as follow:
 * PAUSE|pauseTime
 
 This pause is more of a global pause and will halt nPose execution of the remaining items within the notecard for the duration of the pauseTime.
 
-### **SATMSG**
+### SATMSG
 The syntax is as follows:
 * SATMSG|arbNum|message[|seat#]
 
@@ -93,7 +93,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 1. Place the SATMSG just below the ANIM line that the SATMSG should be associated with.  There is no need to use the 'optional' seat# this way.
 2. Add the 'optional' seat# at the end of the SATMSG line.  This will tell nPose which seat to associate the SATMSG with.  If SATMSG lines are needed with SCHMOE/SCHMO lines, the 'optional' seat# becomes 'required'. If the 'optional' seat# is used, they can be placed in any order within the notecard.
 
-### **NOTSATMSG**
+### NOTSATMSG
 The syntax is as follows:
 * NOTSATMSG|arbNum|message[|seat#]
 
