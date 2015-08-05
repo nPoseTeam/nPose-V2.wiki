@@ -2,7 +2,7 @@ User Defined Permissions (UDP) is an extension of the [[Button Permissions]], wh
 To do so, the menu have to know 3 things:
 
 1. the Name of the UDP
-2. the Type of the UPP
+2. the Type of the UDP
 3. the Value of the UDP
 
 These three have to be send as a Comma Separated List to the menu script with the corresponding link Message:
@@ -13,10 +13,10 @@ These three have to be send as a Comma Separated List to the menu script with th
 `string udpValue="`*the value*`"; //must not contain a ","`  
 `llMessageLinked(LINK_SET, USER_PERMISSION_UPDATE, llList2CSV([UDP_NAME, UDP_TYPE, udpValue]), NULL_KEY);`
 
-Everytime the udpValue changes, this linkMessage has to be send.
+Every time the `udpValue` changes, this linkMessage has to be send.
 
 ## UDP Name
-The name is chosen by you. It has to be unique. Therefore we maintain a list with registered UDP [[UDP Register]].
+The name is chosen by you. It has to be unique. Therefore we maintain a list with registered UDP names ([[UDP Register]]).
 If you want to use UDP for your own purpose (don't want to give your scripts away) you should prefix your UDP name with `my`. UDP names with the `my`prefix don't need to be registered.
 
 ## UDP types and values
@@ -33,7 +33,7 @@ Using this type allows you to simply switch on/off menu buttons.
 ### UDP type `list`
 The `list` type expects a list of Avatar UUIDs (concentrated into a string) as the `udpValue`. If the UUID of the Avatar using the menu is inside this "list", the corresponding UPD is evaluated as `TRUE` (the button is shown).
 
-## Exapmles
+## Examples
 There are two example scripts inside the nPose plugins folder:
 
 ### `nPose DayNight Plugin`
@@ -41,5 +41,5 @@ This shows you the use of the `bool` type. You may also find it here:
 [[https://github.com/LeonaMorro/nPose-DayNight-plugin]]
 
 ### `nPose AccessControlList Plugin`
-This shows you the use of the `list` type (and also the use of the new NC Reader). You may also find it here:
+This shows you the use of the `list` type (and also the use of the new NC Reader). You may also find it here:  
 [[https://github.com/LeonaMorro/nPose-AccessControlList-plugin]]
