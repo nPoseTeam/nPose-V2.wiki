@@ -1,7 +1,7 @@
 There are several key words that nPose is looking for when processing lines within a notecard.  These key words are as follows:
 * [ANIM](#anim)
-* [SCHMO](#schmo and schmoe)
-* [SCHMOE](#schmo and schmoe)
+* [SCHMO](#schmo-and-schmoe)
+* [SCHMOE](#schmo-and-schmoe)
 * [PROP](#prop)
 * [LINKMSG](#linkmsg)
 * [PAUSE](#pause)
