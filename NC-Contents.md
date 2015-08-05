@@ -1,5 +1,5 @@
 There are several key words that nPose is looking for when processing lines within a notecard.  These key words are as follows:
-* ANIM
+* [ANIM](### ANIM)
 * SCHMO
 * SCHMOE
 * PROP
@@ -12,7 +12,7 @@ Key words are always all capital letters.
 
 _NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN THESE LINES WITH THE POUND SIGN (#).  DOING THIS WILL HELP NPOSE TO RUN FASTER._
 
-### **ANIM**
+### ANIM
 The syntax is as follows:
 * ANIM|animation|<0,0,0>|<0,0,0>[|facial[|seat name]]
 
