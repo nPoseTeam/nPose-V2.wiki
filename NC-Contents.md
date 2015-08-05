@@ -2,7 +2,7 @@ There are several key words that nPose is looking for when processing lines with
 * [ANIM](### ANIM)
 * SCHMO
 * SCHMOE
-* [PROP](/### PROP)
+* [PROP](### PROP)
 * LINKMSG
 * PAUSE
 * SATMSG
