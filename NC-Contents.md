@@ -56,6 +56,8 @@ Since this function only replaces seats and does not add them there should be a 
 *  When multiple SCHMO lines are in the same notecard, only the menu users' seats will change.
 *  When multiple SCHMOE lines are in the same notecard, all these seats will change.
 
+[TOP](NC Contents)
+
 ### PROP
 The syntax is as follows:
 * PROP|propName|<0,0,0>|<0,0,0>[|explicit]
@@ -68,6 +70,8 @@ As always the position and rotation vectors are an offset referenced from the pr
 The syntax for explicit die command:
 * PROP|propName|propName=die
 
+[TOP](NC Contents)
+
 ### LINKMSG
 The syntax is as follows:
 * LINKMSG|arbNum|message[|%AVKEY%[|pauseTime]]
@@ -79,11 +83,15 @@ LINKMSG lines execute as soon as they are processed from the notecard and the li
 The optional %AVKEY% is used when a specific command needs to know who touched the menu.  This will grab the menu toucher's key and pass it along with the message. 
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose send the message (such as temp attach commands).  No other functions will be delayed if this LINKMSG is the last line in the notecard.
 
+[TOP](NC Contents)
+
 ### PAUSE
 The syntax is as follow:
 * PAUSE|pauseTime
 
 This pause is more of a global pause and will halt nPose execution of the remaining items within the notecard for the duration of the pauseTime.
+
+[TOP](NC Contents)
 
 ### SATMSG
 The syntax is as follows:
@@ -94,6 +102,8 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 
 1. Place the SATMSG just below the ANIM line that the SATMSG should be associated with.  There is no need to use the 'optional' seat# this way.
 2. Add the 'optional' seat# at the end of the SATMSG line.  This will tell nPose which seat to associate the SATMSG with.  If SATMSG lines are needed with SCHMOE/SCHMO lines, the 'optional' seat# becomes 'required'. If the 'optional' seat# is used, they can be placed in any order within the notecard.
+
+[TOP](NC Contents)
 
 ### NOTSATMSG
 The syntax is as follows:
