@@ -54,7 +54,7 @@ Since this function only replaces seats and does not add them there should be a 
 *  When multiple SCHMO lines are in the same notecard, only the menu users' seats will change.
 *  When multiple SCHMOE lines are in the same notecard, all these seats will change.
 
-#PROP
+###PROP
 The syntax is as follows:
 * PROP|propName|<0,0,0>|<0,0,0>[|explicit]
 
