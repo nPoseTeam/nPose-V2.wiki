@@ -35,7 +35,7 @@ If the core sees only one line in the notecard, it will setup nPose to have only
 
 _NOTE:  The facials and seat names are optional.  They do not have to be included for the rest to work._
 
-[TOP](wiki/NC Contents)
+[TOP](NC Contents)
 
 ### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
