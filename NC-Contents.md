@@ -60,7 +60,7 @@ Since this function only replaces seats and does not add them there should be a 
 
 ### PROP
 The syntax is as follows:
-* PROP|propName|<0,0,0>|<0,0,0>[|explicit]
+* `PROP|propName|<0,0,0>|<0,0,0>[|explicit]`
 
 The syntax is written this way to indicate that explicit is optional.
 
@@ -68,13 +68,13 @@ _NOTE: For nPose control of props, they must have the prop plugin within their c
 
 As always the position and rotation vectors are an offset referenced from the prim that the core script is in.  The position vector can be anywhere within a sim the owner has permissions to build.  A normal prop will live only as long as the pose set and will be deleted. The optional 'explicit' prop will live until explicitly told to die.
 The syntax for explicit die command:
-* PROP|propName|propName=die
+* `PROP|propName|propName=die`
 
 [TOP](NC Contents)
 
 ### LINKMSG
 The syntax is as follows:
-* LINKMSG|arbNum|message[|%AVKEY%[|pauseTime]]
+* `LINKMSG|arbNum|message[|%AVKEY%[|pauseTime]]`
 
 The syntax is werittne this way to indicate that %AVKEY% and delay time are optional.
          
@@ -87,7 +87,7 @@ The optional 'pauseTime' is specifically intended for use when a prop is rezzed 
 
 ### PAUSE
 The syntax is as follow:
-* PAUSE|pauseTime
+* `PAUSE|pauseTime`
 
 This pause is more of a global pause and will halt nPose execution of the remaining items within the notecard for the duration of the pauseTime.
 
@@ -95,7 +95,7 @@ This pause is more of a global pause and will halt nPose execution of the remain
 
 ### SATMSG
 The syntax is as follows:
-* SATMSG|arbNum|message[|seat#]
+* `SATMSG|arbNum|message[|seat#]`
 
 SATMSG lines are intended to do much the same work as a LINKMSG except they don't execute until someone sits a particular seat.  SATMSG processing will automatically grab the sitter's key and pass it with the message.
 There are now two ways to associate a particular SATMSG with a particular seat.
@@ -107,7 +107,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 
 ### NOTSATMSG
 The syntax is as follows:
-* NOTSATMSG|arbNum|message[|seat#]
+* `NOTSATMSG|arbNum|message[|seat#]`
 
 NOTSATMSG lines are exactly the same as SATMSG lines with the exception that NOTSAGMSG lines run when someone is no long in that particular seat or the pose set is changed.
 
