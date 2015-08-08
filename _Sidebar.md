@@ -7,3 +7,5 @@
   * [[Button Permissions]]
   * [[User Defined Permission]]
     * [[UDP Register]]
+* [[NC Reader]]
+  * [[NC Reader Link Messages]]

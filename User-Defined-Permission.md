@@ -7,12 +7,13 @@ To do so, the menu have to know 3 things:
 
 These three have to be send as a Comma Separated List to the menu script with the corresponding link Message:
 
-`integer USER_PERMISSION_UPDATE = -806;`  
-`string UDP_NAME="`*the name*`";`  
-`string UDP_TYPE="`*the type*`";`  
-`string udpValue="`*the value*`"; //must not contain a ","`  
-`llMessageLinked(LINK_SET, USER_PERMISSION_UPDATE, llList2CSV([UDP_NAME, UDP_TYPE, udpValue]), NULL_KEY);`
-
+```lsl
+integer USER_PERMISSION_UPDATE = -806;
+string UDP_NAME="*** the name ***";
+string UDP_TYPE="*** the type ***";
+string udpValue="*** the value ***"; //must not contain a ","
+llMessageLinked(LINK_SET, USER_PERMISSION_UPDATE, llList2CSV([UDP_NAME, UDP_TYPE, udpValue]), NULL_KEY);
+```
 Every time the `udpValue` changes, this linkMessage has to be send.
 
 ## UDP Name
