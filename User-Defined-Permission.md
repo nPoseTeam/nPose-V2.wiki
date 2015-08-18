@@ -16,6 +16,9 @@ llMessageLinked(LINK_SET, USER_PERMISSION_UPDATE, llList2CSV([UDP_NAME, UDP_TYPE
 ```
 Every time the `udpValue` changes, this linkMessage has to be send.
 
+Syntax of the string part of the linkmessage:  
+`UDP_NAME1, UDP_TYPE1, udpValue1[, UDP_NAME2, UDP_TYPE2, udpValue2[, ...]]`
+
 ## UDP Name
 The name is chosen by you. It has to be unique. Therefore we maintain a list with registered UDP names ([[UDP Register]]).
 If you want to use UDP for your own purpose (don't want to give your scripts away) you should prefix your UDP name with `my`. UDP names with the `my`prefix don't need to be registered.
