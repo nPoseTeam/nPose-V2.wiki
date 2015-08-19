@@ -48,8 +48,8 @@ _NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILD
 
  The syntax is written this way because there are 2 required elements (keyword, and seat#) and all other elements are optional.
 
- seat# = number value of the seat to be replaced.
- animation = inventory name of animation
+ seat# = number value of the seat to be replaced.  
+ animation = inventory name of animation  
  seat name = How the seat is named in the change seat menu if no one is sitting in that spot
          
 Since this function only replaces seats and does not add them there should be a DEFAULT: set defining the amount of seats available.
