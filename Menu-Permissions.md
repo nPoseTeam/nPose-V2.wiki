@@ -22,4 +22,14 @@ If Menu Permissions are set to "Group", then the menu requester must activate th
 
 If Menu Permissions are set to anything other than Public or Group, the menu script will not recognize this permission and (by default) only the build owner will have access to pull the nPose menu.
 
+### Build Menu Permissions into the menu:
+When a build would function better where the owner has the ability to change the Menu Permissions from the menu, it can be done as follows:
+Make 3 notecards using similar names and these contents:
 
+| Name | Contents |
+|-----------|---------------------------------|
+|BTN:Utilities:Permits:Owner{Owner}|`LINKMSG|-240|permit=Owner`|
+|BTN:Utilities:Permits:Group{Owner}|`LINKMSG|-240|permit=Group`|
+|BTN:Utilities:Permits:Public{Owner}|`LINKMSG|-240|permit=Public`|
+
+Add these notecards to the build and now the owner will have the ability to change permissions from the nPose menu.
