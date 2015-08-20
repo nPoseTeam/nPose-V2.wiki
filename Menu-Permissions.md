@@ -1,4 +1,4 @@
-# MENU PERMISSIONS
+# MENU PERMISSIONS:
 ***
 Menu Permissions are one of a few options that can be set for nPose to control globally how nPose reacts in certain situations.  For a more on these global options, see [Setting nPose Global Options](NC Contents).
 
@@ -21,6 +21,9 @@ By default, the menu script will automatically set the Menu Permissions to "Publ
 If Menu Permissions are set to "Group", then the menu requester must activate the same group that nPose is set to pull the nPose menu.
 
 If Menu Permissions are set to anything other than Public or Group, the menu script will not recognize this permission and (by default) only the build owner will have access to pull the nPose menu.
+
+### Recommended way to set Menu Permissions:
+The nPose system picks one pose set to use as the default pose set in the system.  This default pose set will be used when nPose scripts are reset which means all of the notecard contents for this specific notecard are processed.  Adding the LINKMSG in this default notecard will ensure that nPose sets the Menu Permissions upon reset (and each time this pose set is selected from the menu).
 
 ### Build Menu Permissions into the menu:
 When a build would function better where the owner has the ability to change the Menu Permissions from the menu, it can be done as follows:
