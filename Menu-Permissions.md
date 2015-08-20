@@ -35,3 +35,6 @@ Make 3 notecards using similar names and these contents:
 |BTN:Utilities:Permits:Public{Owner}|`LINKMSG|-240|permit=Public`|
 
 Add these notecards to the build and now the owner will have the ability to change permissions from the nPose menu.
+
+### Checking Current Menu Permissions setting:
+The menu does offer a way to check what the Menu Permissions are currently set to.  Navigate to the Admin submenu and click the Options button.  Within the header of this menu the owner will see what all of the current option settings are set to.
