@@ -4,12 +4,12 @@ There are some options to set up how nPose will react in certain situations.  Th
 
 | Option | Setting | Description |
 |--------|---------|-------------|
-|[2default](2default)| on/off  | Change to default pose when all sitters stand or menu times out |
-|menuonsit|on/off  | Menu pops up automatically for each sitter when they first sit|
-|sit2getmenu|on/off|No menu comes up when clicking the build while standing |
-|facialExp| on/off  | Global on/off of facials for all sitters |
-|menudist| (float)meters  | Maximum distance from the nPose build click for menu is allowed |
-|permit  | Public, Group, Owner | Global control for menu when someone clicks the build for menu |
+|[2default](#2default)| on/off  | Change to default pose when all sitters stand or menu times out |
+|[menuonsit](#menuonsit)|on/off  | Menu pops up automatically for each sitter when they first sit|
+|[sit2getmenu](#sit2getmenu)|on/off|No menu comes up when clicking the build while standing |
+|[facialExp](#facialExp)| on/off  | Global on/off of facials for all sitters |
+|[menudist](#menudist)| (float)meters  | Maximum distance from the nPose build click for menu is allowed |
+|[permit](#permit)  | Public, Group, Owner | Global control for menu when someone clicks the build for menu |
 
 Syntax for Options:
 `LINKMSG|-240|option=value[~option=value]`
