@@ -38,3 +38,4 @@ This option sets the maximum distance an Avatar can be away from the nPose build
 
 ### permit:
 This option sets up the [Menu Permissions](Menu Permissions) for the build and determines which group of users can ever get a menu when clicked.
+[Button Permissions](Button Permissions) are applied after this global permit is set.  This means that after a user is qualified to get the menu, some menu buttons may not be displayed depending on how the button permissions are set for each of the menu button.
