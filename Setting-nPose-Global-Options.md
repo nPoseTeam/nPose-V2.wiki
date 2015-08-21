@@ -4,7 +4,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 
 | Option | Setting | Description |
 |--------|---------|-------------|
-|2default| on/off  | Change to default pose when all sitters stand or menu times out |
+|[2default](2default)| on/off  | Change to default pose when all sitters stand or menu times out |
 |menuonsit|on/off  | Menu pops up automatically for each sitter when they first sit|
 |sit2getmenu|on/off|No menu comes up when clicking the build while standing |
 |facialExp| on/off  | Global on/off of facials for all sitters |
