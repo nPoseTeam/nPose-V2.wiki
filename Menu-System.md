@@ -26,4 +26,4 @@ _Note:  The length of the text that fits onto a button is roughly 12 characters.
 In some cases it may not make sense to re-menu after a button click on the menu.  For example, `BTN:Utilities:Admin{owner}`.  This notecard has a LINKMSG inside which calls a second menu and nPose will also re-menu and two menus will be displayed (one over the top of another).  This is really not a desirable situation and can be avoided by adding a minus to the end of the button name, thus the button name would be `BTN:Utilities:Admin-{owner}`.  For esthetics of the displayed button name use something like `BTN:Utilities:-Admin-{owner}`
 
 ### **Button permissions:**
-We can set permissions for a notecard which will selectively hide the button in the menu.  See document "Button Permissions" for more information on how to use them.
+We can set permissions for a notecard which will selectively hide the button in the menu.  See document ["Button Permissions"](Button Permissions) for more information on how to use them.
