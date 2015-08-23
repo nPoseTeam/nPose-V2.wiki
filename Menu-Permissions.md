@@ -1,5 +1,3 @@
-### MENU PERMISSIONS:
-***
 Menu Permissions are one of a few options that can be set for nPose to control globally how nPose reacts in certain situations.  For a more on these global options, see [Setting Global Options](Setting Global Options).
 
 Menu permissions control who can pull a menu on first click.  There are three options to pick from when setting Menu Permissions:
