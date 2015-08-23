@@ -1,4 +1,3 @@
-### Utility Notecards
 There is a collection of utility notecards which support some vital and optional features of nPose.  The list of provided utility notecards are listed below:
 
 |Utility |Description|
