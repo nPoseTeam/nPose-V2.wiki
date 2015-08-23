@@ -1,4 +1,3 @@
-### **The menu system:**
 The bare minimum we will need to build a working menu system are as follows:
 One prim.  The nPose menu script inside, and the nPose dialog script inside.  Locate these two scripts in the nPose release folder.  Rez a box and edit the box.  Copy these two scripts from your inventory into the Contents tab of the edit window.  The nPose system is notecard driven and uses the names of notecards to build it's menu system.  If you click the rezzed box, currently you will see no menu.
 
