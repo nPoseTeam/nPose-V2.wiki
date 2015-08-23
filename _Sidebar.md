@@ -8,6 +8,7 @@
   * [[User Defined Permission]]
     * [[UDP Register]]
 * [[Setting Global Options]]
+* [[Utility Notecards]]
 * [[NC Reader]]
   * [[NC Reader Link Messages]]
 * [Known LinkMessage numbers](https://github.com/HowardBaxton/nPose/blob/master/Tools/UniversalLinkMessageListener%28nPose%29.lsl) 
