@@ -7,6 +7,7 @@
   * [[Button Permissions]]
   * [[User Defined Permission]]
     * [[UDP Register]]
+* [[Adjusting Poses]]
 * [[Setting Global Options]]
 * [[Utility Notecards]]
 * [[NC Reader]]
