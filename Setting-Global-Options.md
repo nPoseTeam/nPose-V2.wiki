@@ -1,5 +1,3 @@
-### Setting Global Options:
-
 There are some options to set up how nPose will react in certain situations.  These Options are mostly global settings and once they are set will rarely need to be changed for a specific nPose build.  The list of nPose options are here below:
 
 | Option | Setting | Description |
