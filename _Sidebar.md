@@ -1,6 +1,6 @@
 # Table of contents
 
-[[nPose|home]]
+[[nPose Wiki Home|home]]
 * [[NC Contents]]
 * [[Menu System]]
   * [[Menu Permissions]]
