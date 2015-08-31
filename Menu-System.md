@@ -21,6 +21,8 @@ The DEFAULT type notecard follows all the rules of a SET type notecard except th
 ### BTN
 The BTN type notecards allow the build to do many things which do not require building a set of seats while creating a menu button to be used and call some of these things.  The nPose system will not process lines that begin with ANIM, all other contents will be processed.  See [NC Contents](NC Contents) for a more in depth idea of what is possible for BTN type notecards.
 
+### Menu Order
+
 ### Extra Notes
 In some cases it is not desirable to have nPose re-menu, such as when a notecard contents tells nPose to pull a different menu either built in or from a plugin.  Telling nPose not to re-menu is very easy.  Simply add a minus at the end of the button name in the notecard name (SET:Meditate-).
 
