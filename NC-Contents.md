@@ -59,7 +59,7 @@ Since this function only replaces seats and does not add them there should be a 
 
 ### PROP
 The syntax is as follows:
-* `PROP|propName|<0,0,0>|<0,0,0>[|explicit]`
+* `PROP|propName|<0,0,0>|<0,0,0>[|explicit|quiet}]`
 
 The syntax is written this way to indicate that explicit is optional.
 
