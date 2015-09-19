@@ -37,6 +37,6 @@ The button is shown to the user on seat 1.The button is also shown to the user o
 The button is shown to anybody who sits and also to the object owner.
 
 ##Hints
-(added in Hawthorn RC3)
+
 - you can add a button permission to the root menu. For example: `BTN{owner}`
 - Button Permissions are inheritable
