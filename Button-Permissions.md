@@ -40,3 +40,4 @@ The button is shown to anybody who sits and also to the object owner.
 
 - you can add a button permission to the root menu. For example: `BTN{owner}`
 - Button Permissions are inheritable
+- Button Permissions must be the last thing to appear in NC name.  They cannot appear in the middle somewhere.
