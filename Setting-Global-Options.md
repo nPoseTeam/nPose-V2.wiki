@@ -1,13 +1,13 @@
 There are some options to set up how nPose will react in certain situations.  These Options are mostly global settings and once they are set will rarely need to be changed for a specific nPose build.  The list of nPose options are here below:
 
-| Option | Setting | Description |
-|--------|---------|-------------|
-|[2default](#2default)| on/off  | Change to default pose when all sitters stand or menu times out |
-|[menuonsit](#menuonsit)|on/off  | Menu pops up automatically for each sitter when they first sit|
-|[sit2getmenu](#sit2getmenu)|on/off|No menu comes up when clicking the build while standing |
-|[facialExp](#facialExp)| on/off  | Global on/off of facials for all sitters |
-|[menudist](#menudist)| (float)meters  | Maximum distance from the nPose build click for menu is allowed |
-|[permit](#permit)  | Public, Group, Owner | Global control for menu when someone clicks the build for menu |
+| Option | Setting | Default | Description |
+|--------|---------|---------|-------------|
+|[2default](#2default)| on/off  | off | Change to default pose when all sitters stand or menu times out |
+|[menuonsit](#menuonsit)|on/off  | off | Menu pops up automatically for each sitter when they first sit|
+|[sit2getmenu](#sit2getmenu)|on/off| off | No menu comes up when clicking the build while standing |
+|[facialExp](#facialExp)| on/off  | on | Global on/off of facials for all sitters |
+|[menudist](#menudist)| (float)meters  | 30.0 | Maximum distance from the nPose build click for menu is allowed |
+|[permit](#permit)  | Public, Group, Owner | Public | Global control for menu when someone clicks the build for menu |
 
 Syntax for Options:
 `LINKMSG|-240|option=value[~option=value]`
