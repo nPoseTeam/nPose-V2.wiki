@@ -2,7 +2,7 @@
 [[nPose Wiki Home|home]]
 
 * [[Simple Single Sitter]]
-  * [[Adding Couples Siters]]
+  * [[Adding Couples Sitters]]
   * [[Adding SCHMO]]
 
 
