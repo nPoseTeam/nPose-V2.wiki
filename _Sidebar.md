@@ -3,6 +3,8 @@
 
 * [[Simple Single Sitter]]
   * [[Adding Couples Siters]]
+  * [[Adding SCHMO]]
+
 
 * [[NC Contents]]
 * [[Menu System]]
