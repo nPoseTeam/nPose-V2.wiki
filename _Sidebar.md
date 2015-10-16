@@ -1,8 +1,8 @@
 # Table of contents
 [[nPose Wiki Home|home]]
 
-[[Simple Single Sitter nPose object]]
-* [[Editing Adding a Second Seat as in Couples]]
+* [[Simple Single Sitter nPose object]]
+  * [[Adding a Second Seat as in Couples]]
 
 * [[NC Contents]]
 * [[Menu System]]
