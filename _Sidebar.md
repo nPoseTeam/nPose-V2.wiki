@@ -1,6 +1,8 @@
 # Table of contents
-
 [[nPose Wiki Home|home]]
+
+[[Simple Single Sitter nPose object]]
+
 * [[NC Contents]]
 * [[Menu System]]
   * [[Menu Permissions]]
