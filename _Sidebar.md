@@ -2,7 +2,7 @@
 [[nPose Wiki Home|home]]
 
 * [[Simple Single Sitter]]
-  * [[Simple Couples Siters]]
+  * [[Adding Couples Siters]]
 
 * [[NC Contents]]
 * [[Menu System]]
