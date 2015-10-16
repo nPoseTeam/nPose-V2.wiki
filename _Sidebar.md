@@ -2,7 +2,7 @@
 [[nPose Wiki Home|home]]
 
 * [[Simple Single Sitter nPose object]]
-  * [[Adding a Second Seat as in Couples]]
+  * [[Simple Couples Siters]]
 
 * [[NC Contents]]
 * [[Menu System]]
