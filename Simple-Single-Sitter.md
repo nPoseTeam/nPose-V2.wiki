@@ -11,7 +11,7 @@ To make the most simple object animate an Avatar when seated, rez this object in
 * nPose Slave
 * BTN:Utilities:Admin-{owner}
 
-Once this is done the object will function with a menu.  Click the object and a dialog menu will pop up on your viewer screen.  We cannot sit our object however.  We will need to add a few more things to allow us to sit.
+Once this is done the object will function with a menu.  Click the object and a dialog menu will pop up on your viewer screen.  We cannot sit our object however.  We will need to add a couple more things to allow us to sit.
 
 Pick a single animation from your inventory to be used to animate a sitter and add it to the contents of the object.  For the purpose of this document, I will use the animation named "meditation".  If you don't have this animation, any that you have in your inventory will work.
 
