@@ -94,7 +94,7 @@ This pause is more of a global pause and will halt nPose execution of the remain
 
 ### SATMSG
 The syntax is as follows:
-* `SATMSG|arbNum|message[|seat#]`
+* `SATMSG|arbNum|message[id[|seat#]]`
 
 SATMSG lines are intended to do much the same work as a LINKMSG except they don't execute until someone sits a particular seat.  SATMSG processing will automatically grab the sitter's key and pass it with the message.
 There are now two ways to associate a particular SATMSG with a particular seat.
@@ -106,7 +106,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 
 ### NOTSATMSG
 The syntax is as follows:
-* `NOTSATMSG|arbNum|message[|seat#]`
+* `NOTSATMSG|arbNum|message[id[|seat#]]`
 
 NOTSATMSG lines are exactly the same as SATMSG lines with the exception that NOTSAGMSG lines run when someone is no long in that particular seat or the pose set is changed.
 
