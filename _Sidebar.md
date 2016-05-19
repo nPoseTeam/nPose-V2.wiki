@@ -19,3 +19,4 @@
   * [[NC Reader Link Messages]]
 * [Known LinkMessage numbers](https://github.com/HowardBaxton/nPose/blob/master/Tools/UniversalLinkMessageListener%28nPose%29.lsl) 
 * [[Known plugins]]
+* [Starter Videos](http://docs.npose.org/en/latest/getting-started.html)
