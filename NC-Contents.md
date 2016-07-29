@@ -71,6 +71,7 @@ The syntax for explicit die command:
 * `PROP|propName|propName=die`
 
 The optional 'quiet' prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move (new in V2.01).
+
 [TOP](NC Contents)
 
 ### LINKMSG
