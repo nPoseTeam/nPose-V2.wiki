@@ -61,7 +61,7 @@ Since this function only replaces seats and does not add them there should be a 
 The syntax is as follows:
 * `PROP|propName|<0,0,0>|<0,0,0>[|explicit|quiet]`
 
-The syntax is written this way to indicate that explicit is optional.
+The syntax is written this way to indicate that explicit and also quiet are optional.
 
 _NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
 
