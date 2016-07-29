@@ -63,7 +63,7 @@ The syntax is as follows:
 
 The syntax is written this way to indicate that explicit is optional.
 
-_NOTE: For nPose control of props, they must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
+_NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
 
 The position and rotation vectors are an offset referenced from the prim that the core script is in.  The position vector can be anywhere within a sim the owner has permissions to build.  A normal prop will live only as long as the pose set and will be deleted. The optional 'explicit' prop will live until explicitly told to die.
 The syntax for explicit die command:
