@@ -53,8 +53,8 @@ _NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILD
          
 Since this function only replaces seats and does not add them there should be a DEFAULT: set defining the amount of seats available.
 *  SCHMO lines can only be run when requested from the menu and requires a menu user's key.
-*  SCHMOE lines are free from the menu user restriction and can be run from a plug in or other such source.
-*  When multiple SCHMO lines are in the same notecard, only the menu users' seats will change.
+*  SCHMOE lines are free from the menu user restriction and can be run from a plug-in or other such source.
+*  When multiple SCHMO lines are in the same notecard, only the menu user's seats will change.
 *  When multiple SCHMOE lines are in the same notecard, all these seats will change.
 
 [TOP](NC Contents)
