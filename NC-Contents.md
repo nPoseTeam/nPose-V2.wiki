@@ -40,7 +40,7 @@ _NOTE:  The facials and seat names are optional.  They do not have to be include
 ### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
 
-_NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILD USING THE KEYWORD 'ANIM'._
+_NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT USING THE KEYWORD 'ANIM'._
 
  The syntax is as follows:
 *  `SCHMO|seat#|animation|<0,0,0>|<0,0,0>[|facial|[seat name]]`
