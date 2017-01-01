@@ -20,5 +20,5 @@
 * [Known LinkMessage numbers](https://github.com/HowardBaxton/nPose/blob/master/Tools/UniversalLinkMessageListener%28nPose%29.lsl) 
 * [[Known plugins]]
 * [Starter Videos](http://docs.npose.org/en/latest/getting-started.html)
-
 * [Another Starter Videos](https://www.youtube.com/watch?v=BhkMiYZ1l7I&t=9s)
+* [nPose Customization Video](https://www.youtube.com/watch?v=fUwj_d1Ffb8)
